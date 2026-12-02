@@ -1,0 +1,1 @@
+{"name":"我的第一个 App","short_name":"我的小 App","start_url":"./","scope":"./","display":"standalone","background_color":"#f7f4ff","theme_color":"#f5f2ff","icons":[{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
